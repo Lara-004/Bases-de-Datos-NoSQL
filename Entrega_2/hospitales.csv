@@ -1,0 +1,7 @@
+﻿id_hospital;nombre;municipio;distrito;direccion;codigo_postal
+CH0041;Hospital Universitario La Paz;Madrid;Fuencarral-El Pardo;PASEO de la Castellana 261;28046
+CH0049;Hospital Universitario Ramón y Cajal;Madrid;Fuencarral-El Pardo;CTRA de Colmenar Viejo KM.9,1;28034
+CH0053;Hospital Clínico San Carlos;Madrid;Moncloa-Aravaca;CALLE del Profesor Martín Lagos s/n;28040
+CH0075;Hospital Universitario de Getafe;Getafe;;CTRA de Madrid-Toledo KM.12,500;28905
+CH0086;Hospital Universitario de Fuenlabrada;Fuenlabrada;;CMNO del Molino 2;28942
+CH0034;Hospital General Universitario Gregorio Marañón;Madrid;Retiro;CALLE del Doctor Esquerdo 46;28007

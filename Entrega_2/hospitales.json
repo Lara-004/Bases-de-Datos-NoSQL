@@ -1,0 +1,278 @@
+[
+    {
+        "nombre": "Hospital Universitario La Paz",
+        "municipio": "Madrid",
+        "distrito": "Fuencarral-El Pardo",
+        "direccion": "PASEO de la Castellana 261",
+        "codigo_postal": "28046",
+        "_id": "CH0041",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E07",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E08",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E09",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E10",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Hospital Universitario Ramón y Cajal",
+        "municipio": "Madrid",
+        "distrito": "Fuencarral-El Pardo",
+        "direccion": "CTRA de Colmenar Viejo KM.9,1",
+        "codigo_postal": "28034",
+        "_id": "CH0049",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E07",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E08",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E09",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E10",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Hospital Clínico San Carlos",
+        "municipio": "Madrid",
+        "distrito": "Moncloa-Aravaca",
+        "direccion": "CALLE del Profesor Martín Lagos s/n",
+        "codigo_postal": "28040",
+        "_id": "CH0053",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E07",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E08",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E09",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E10",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Hospital Universitario de Getafe",
+        "municipio": "Getafe",
+        "distrito": "",
+        "direccion": "CTRA de Madrid-Toledo KM.12,500",
+        "codigo_postal": "28905",
+        "_id": "CH0075",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E07",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E09",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Hospital Universitario de Fuenlabrada",
+        "municipio": "Fuenlabrada",
+        "distrito": "",
+        "direccion": "CMNO del Molino 2",
+        "codigo_postal": "28942",
+        "_id": "CH0086",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Hospital General Universitario Gregorio Marañón",
+        "municipio": "Madrid",
+        "distrito": "Retiro",
+        "direccion": "CALLE del Doctor Esquerdo 46",
+        "codigo_postal": "28007",
+        "_id": "CH0034",
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E07",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E08",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E09",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E10",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    }
+]

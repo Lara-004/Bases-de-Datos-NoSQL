@@ -1,0 +1,91 @@
+CATÁLOGO SANITARIO — FUENTES Y DECISIONES DE NORMALIZACIÓN
+Fecha de consulta: 11/12/2026.
+
+1. Origen y alcance
+CSV institucional centros_servicios_establecimientos_sanitarios.csv, facilitado por la usuaria: 46.325 filas y 14 columnas. Se filtra por identificador oficial y por las diez denominaciones elegidas. Directorio del SERMAS: https://www.comunidad.madrid/salud/hospitales-red-servicio-madrileno-salud
+El catálogo es una selección académica de prestaciones documentadas, no un directorio completo ni una recomendación asistencial. La ausencia de una asociación periférica no demuestra que la prestación no exista.
+
+2. Hospitales: identificación, localización y clasificación
+CH0041 — La Paz
+Ficha y centros dependientes: https://www.comunidad.madrid/centros/hospital-universitario-paz
+Distrito: https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Fuencarral-El-Pardo/Hospital-Universitario-la-Paz/?vgnextchannel=7c73ca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=61231c7a2c61c010VgnVCM100000b205a0aRCRD
+Memoria 2024, p. 21: https://www.comunidad.madrid/hospital/lapaz/file/7708/download?token=cgR0zFEZ#page=21
+
+CH0049 — Ramón y Cajal
+Ficha: https://www.comunidad.madrid/centros/hospital-universitario-ramon-cajal
+Distrito: https://www.madrid.es/portales/munimadrid/es/Hospital-Universitario-Ramon-y-Cajal/?vgnextchannel=2c21ca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=8ca21c7a2c61c010VgnVCM1000000b205a0aRCRD
+Memoria 2024, p. 22: https://www.comunidad.madrid/hospital/ramonycajal/sites/ramonycajal/files/2026-01/memoria_2024_hu_ryc.pdf#page=22
+La memoria enumera Cirugía Pediátrica separadamente de Cirugía Cardiaca Pediátrica, aunque la primera no figura como entrada independiente en el listado web de servicios quirúrgicos.
+
+CH0053 — Clínico San Carlos
+Ficha: https://www.comunidad.madrid/centros/hospital-clinico-san-carlos
+Distrito: https://www.madrid.es/portales/munimadrid/es/Hospital-Clinico-San-Carlos/?vgnextchannel=2bc2c8eb248fe410VgnVCM1000000b205a0aRCRD&vgnextfmt=default&vgnextoid=43811c7a2c61c010VgnVCM1000000b205a0aRCRD
+Memoria 2024, p. 20: https://www.comunidad.madrid/hospital/clinicosancarlos/file/5740/download?token=3Uprt4Au#page=20
+
+CH0075 — Getafe
+Ficha: https://www.comunidad.madrid/centros/hospital-universitario-getafe
+Memoria 2024, p. 18: https://www.comunidad.madrid/hospital/getafe/file/4878/download?token=mG2T0I-F#page=18
+La memoria clasifica Dermatología como quirúrgica aunque la web la incluye entre servicios médicos: https://www.comunidad.madrid/hospital/getafe/profesionales/servicios-medicos. Se prioriza la memoria anual para aplicar el mismo criterio a los seis hospitales. Cirugía Pediátrica y Cirugía Oral y Maxilofacial constan como servicios de referencia del HU 12 de Octubre, no se incluyen como propios.
+
+CH0086 — Fuenlabrada
+Ficha: https://www.comunidad.madrid/centros/hospital-universitario-fuenlabrada
+Memoria 2024, p. 19: https://www.comunidad.madrid/hospital/fuenlabrada/file/4951/download?token=YfwmimCs#page=19
+Oferta asistencial: https://www.comunidad.madrid/hospital/fuenlabrada/ciudadanos/oferta-asistencial
+El grupo quirúrgico y médico-quirúrgico se normaliza a Quirúrgica. No se incluyen Neurocirugía, Cirugía Pediátrica, Angiología y Cirugía Vascular ni Cirugía Maxilofacial, por constar otros hospitales de referencia.
+
+CH0034 — Gregorio Marañón
+Ficha: https://www.comunidad.madrid/centros/hospital-general-universitario-gregorio-maranon
+Distrito: https://www.madrid.es/portales/munimadrid/es/Hospital-General-Universitario-Gregorio-Maranon/?vgnextchannel=7cb0ca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=7a221c7a2c61c010VgnVCM1000000b205a0aRCRD
+Memoria 2024, p. 22: https://www.comunidad.madrid/hospital/gregoriomaranon/file/9262/download?token=iedlKgGR#page=22
+
+3. Centros periféricos: identificación, vinculaciones y oferta
+C01 — José Marvá (CH0041), E01 E04 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-jose-marva
+C02 — Peñagrande (CH0041), E01 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-pena-grande
+C03 — Colmenar Viejo Sur (CH0041), E01 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-colmenar-viejo-sur
+Fuente de vinculación C01-C03: ficha del Hospital La Paz. Oferta de los tres: https://www.comunidad.madrid/hospital/lapaz/profesionales/otros-servicios/centros-especialidades
+
+C04 — Emigrantes (CH0049), E01 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-emigrantes
+Vinculación: ficha del Hospital Ramón y Cajal.
+Distrito: https://www.madrid.es/portales/munimadrid/es/Centro-de-Especialidades-Periferico-Emigrantes/?vgnextchannel=2c21ca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=42c2c21209737910VgnVCM1000001d4a900aRCRD
+Oferta, plano de consultas p. 2: https://www.comunidad.madrid/hospital/ramonycajal/file/3154/download?token=ZMQFSuPi#page=2
+
+C05 — Modesto Lafuente (CH0053), E01 E02 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-modesto-lafuente
+C06 — Avenida de Portugal (CH0053), E01 E03 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-avenida-portugal
+Distrito C06: https://www.madrid.es/portales/munimadrid/es/Centro-de-Especialidades-Periferico-Avenida-de-Portugal/?vgnextchannel=6f4700f20f599010VgnVCM100000d90ca8c0RCRD&vgnextfmt=default&vgnextoid=4e91c21209737910VgnVCM1000001d4a900aRCRD
+Discrepancia C06: la ficha autonómica indica Avenida de Portugal 155 y Moncloa; la ficha municipal indica Puerta del Ángel/Latina (y se han observado variantes del número de vía). Se usa el número 155 publicado por la Comunidad y el distrito Latina del Ayuntamiento, competente en delimitación territorial. Conviene conservar ambas referencias.
+Vinculación C05-C06: ficha del Hospital Clínico San Carlos. Oferta: https://www.comunidad.madrid/hospital/clinicosancarlos/ciudadanos/oferta-asistencial-horario-tarde
+Neurología en ambos centros, incluida la consulta de Modesto Lafuente no enumerada en la tabla de tarde: https://www.comunidad.madrid/hospital/clinicosancarlos/profesionales/servicios-medicos/neurologia
+
+C07 — Los Ángeles (CH0075), E01 E05 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-angeles
+Vinculación: ficha del Hospital de Getafe.
+E01: https://www.comunidad.madrid/hospital/getafe/profesionales/servicios-medicos/dermatologia
+E05: https://www.comunidad.madrid/hospital/getafe/profesionales/neurologia
+E06: https://www.comunidad.madrid/hospital/getafe/profesionales/servicios-quirurgicos/oftalmologia
+
+C08 — El Arroyo (CH0086), E02 E03 E04 E06
+Ficha: https://www.comunidad.madrid/centros/centro-especialidades-periferico-arroyo
+Vinculación: https://www.comunidad.madrid/hospital/fuenlabrada/ciudadanos/localizacion-plano
+E02: https://www.comunidad.madrid/hospital/fuenlabrada/profesionales/area-asistencia-medica/psiquiatria-salud-mental
+E03: https://www.comunidad.madrid/hospital/fuenlabrada/profesionales/area-asistencia-medica/pediatria
+E04: https://www.comunidad.madrid/hospital/fuenlabrada/profesionales/area-asistencia-medica/alergologia
+E06: https://www.comunidad.madrid/hospital/fuenlabrada/profesionales/area-asistencia-medica/oftalmologia
+
+4. Decisiones de diseño y limitaciones
+- Se conserva la selección inicial de cinco especialidades médicas y cinco quirúrgicas. Dermatología cambia de clasificación según el hospital, por lo que el área se guarda en cada asociación, no como atributo fijo del catálogo. Las memorias de 2024 se usan como referencia uniforme para las seis clasificaciones hospitalarias.
+- Para los centros periféricos, se verifica la prestación en el propio centro y se normaliza el área según la clasificación del servicio del hospital vinculado; esta segunda operación es una decisión del modelo, no una clasificación específica publicada por el centro.
+- Los ID C01-C08 y E01-E10 son internos; no se atribuyen números registrales oficiales ambiguos a los centros. Los ID CH se extraen del CSV institucional.
+- El distrito solo se rellena en el municipio de Madrid. Fuera de él, vacío significa no aplicable (no crear un nodo de distrito vacío en Neo4j).
+- Se preservan las fuentes por identificador en este documento separado, para acompañar los CSV y redactar la memoria. Los enlaces no son columnas de los CSV por la preferencia acordada; deben conservarse al entregar las evidencias.
+- No se utilizan datos de pacientes. No se afirma que la selección sea una cartera exhaustiva de los centros periféricos.
+- CSV delimitados por punto y coma, codificados en UTF-8 con BOM. En Neo4j usar FIELDTERMINATOR ';'; en Python usar encoding='utf-8-sig' y delimiter=';'. Para MongoDB se recomienda transformar a JSON al cargar.
+
+5. Reproducción
+python generar.py centros_servicios_establecimientos_sanitarios.csv
+El script extrae la información original de los hospitales, combina los datos documentales contrastados y comprueba referencias, duplicados, cardinalidades, cobertura y lectura de los cinco CSV. Las fuentes y sus interpretaciones requieren revisión humana; el script no descarga ni verifica automáticamente páginas web.

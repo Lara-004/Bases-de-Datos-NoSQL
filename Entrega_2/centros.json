@@ -1,0 +1,210 @@
+[
+    {
+        "nombre": "José Marvá",
+        "municipio": "Madrid",
+        "distrito": "Tetuán",
+        "direccion": "Calle Bravo Murillo, 317",
+        "_id": "C01",
+        "hospitales_vinculados": [
+            "CH0041"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Peñagrande",
+        "municipio": "Madrid",
+        "distrito": "Fuencarral-El Pardo",
+        "direccion": "Calle Isla de Cerdeña, s/n",
+        "_id": "C02",
+        "hospitales_vinculados": [
+            "CH0041"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Colmenar Viejo Sur",
+        "municipio": "Colmenar Viejo",
+        "distrito": "",
+        "direccion": "Calle Doctor Cecilio de la Morena Arranz, 2",
+        "_id": "C03",
+        "hospitales_vinculados": [
+            "CH0041"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Emigrantes",
+        "municipio": "Madrid",
+        "distrito": "Hortaleza",
+        "direccion": "Calle Arequipa, 30",
+        "_id": "C04",
+        "hospitales_vinculados": [
+            "CH0049"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Modesto Lafuente",
+        "municipio": "Madrid",
+        "distrito": "Chamberí",
+        "direccion": "Calle Modesto Lafuente, 21",
+        "_id": "C05",
+        "hospitales_vinculados": [
+            "CH0053"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Avenida de Portugal",
+        "municipio": "Madrid",
+        "distrito": "Latina",
+        "direccion": "Avenida de Portugal, 155",
+        "_id": "C06",
+        "hospitales_vinculados": [
+            "CH0053"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "Los Ángeles",
+        "municipio": "Getafe",
+        "distrito": "",
+        "direccion": "Avenida de los Ángeles, 53",
+        "_id": "C07",
+        "hospitales_vinculados": [
+            "CH0075"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E01",
+                "area_asistencial": "Quirúrgica"
+            },
+            {
+                "id_especialidad": "E05",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    },
+    {
+        "nombre": "El Arroyo",
+        "municipio": "Fuenlabrada",
+        "distrito": "",
+        "direccion": "Calle Comunidad de Madrid, 10",
+        "_id": "C08",
+        "hospitales_vinculados": [
+            "CH0086"
+        ],
+        "especialidades": [
+            {
+                "id_especialidad": "E02",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E03",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E04",
+                "area_asistencial": "Médica"
+            },
+            {
+                "id_especialidad": "E06",
+                "area_asistencial": "Quirúrgica"
+            }
+        ]
+    }
+]

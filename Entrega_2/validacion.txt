@@ -1,0 +1,10 @@
+Filas de origen: 46325
+hospitales.csv 6
+centros.csv 8
+especialidades.csv 10
+vinculaciones.csv 8
+oferta_asistencial.csv 82
+Asociaciones hospitalarias: 54
+Asociaciones periféricas: 28
+Hospitales por especialidad: {'E01': 6, 'E02': 6, 'E03': 6, 'E04': 6, 'E05': 6, 'E06': 6, 'E07': 5, 'E08': 4, 'E09': 5, 'E10': 4}
+Validaciones superadas.

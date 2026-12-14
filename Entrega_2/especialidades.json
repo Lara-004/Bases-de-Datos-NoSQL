@@ -1,0 +1,42 @@
+[
+    {
+        "nombre": "Dermatología",
+        "_id": "E01"
+    },
+    {
+        "nombre": "Psiquiatría",
+        "_id": "E02"
+    },
+    {
+        "nombre": "Pediatría",
+        "_id": "E03"
+    },
+    {
+        "nombre": "Alergología",
+        "_id": "E04"
+    },
+    {
+        "nombre": "Neurología",
+        "_id": "E05"
+    },
+    {
+        "nombre": "Oftalmología",
+        "_id": "E06"
+    },
+    {
+        "nombre": "Neurocirugía",
+        "_id": "E07"
+    },
+    {
+        "nombre": "Cirugía pediátrica",
+        "_id": "E08"
+    },
+    {
+        "nombre": "Angiología y Cirugía Vascular",
+        "_id": "E09"
+    },
+    {
+        "nombre": "Cirugía maxilofacial",
+        "_id": "E10"
+    }
+]
